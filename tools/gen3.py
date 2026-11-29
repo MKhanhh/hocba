@@ -16,13 +16,13 @@ SLOT = {0: ("Tối", 90), 1: ("Sáng", 120), 2: ("Chiều hoặc tối", 240), 3
         4: ("Cả ngày", 240), 5: ("Chiều và tối", 240), 6: ("Chiều và tối", 240)}
 FULL = {"2026-11-23", "2026-11-24"}
 TRIP = set()
-CAP = {"2026-11-30": (280, 100, "Nhắc lại câu đến hạn tối đa 100 phút · làm câu Đề ôn sát đề và câu hay sai trước")}      # ngày bận: chỉ nhắc lại được khoảng chừng này câu
+CAP = {"2026-11-30": (230, 80, "Nhắc lại câu đến hạn tối đa 80 phút · làm câu Đề ôn sát đề và câu hay sai trước")}      # ngày bận: chỉ nhắc lại được khoảng chừng này câu
 NOTE = {**{f"2026-11-{d}": "Bận · nghỉ" for d in range(14, 26)},
         "2026-11-26": "Đã học Unit 1 · Điền từ I và Unit 2 câu 1–20 dời sang Thứ 6",
         "2026-11-27": "Học ĐỀ ÔN SÁT ĐỀ trước · Unit 3 câu 21–40 + Đọc 2 dời sang Thứ 7",
         "2026-11-28": "Học được Unit 3 câu 21–40, Đọc 2, Unit 4 câu 1–20 · 9 bài còn lại dời sang Chủ nhật",
         "2026-11-29": "Học bù 9 bài của Thứ 7 + học xong hết · dậy 2h · 4 buổi: 2h–5h30, 7h–11h, 12h30–16h, 18h–21h · ngủ trưa 1 tiếng",
-        "2026-11-30": "Chỉ 2 tiếng: nhắc lại + ôn nhanh đề ôn sát đề · ngủ trước 22 giờ"}
+        "2026-11-30": "2 tiếng 30: nhắc lại + câu sai + Đề ôn sát đề (app rồi Azota) · ngủ trước 22 giờ"}
 AIH = "làm theo 4 bước"
 MIN = {}            # phút học mới mỗi bộ
 for n in range(30, 42): MIN[n] = 35   # có mẹo "Thấy → chọn" nên nhanh hơn
@@ -52,8 +52,9 @@ def RL(n, part="1-50", m=None, why="dò lại bài hôm trước"):
         lab, cnt = nm(n), IDX[n]["count"]
     mm = m or max(5, int(round(cnt * 0.55 / 5.0) * 5))
     return ({"type": "relearn", "ref": n, "part": part, "title": f"{why.capitalize()}: {lab} · làm đến khi đúng 100% (đáp án đảo)", "minutes": mm}, "o", None, 0)
-def SW(ref, t, m):
-    return ({"type": "recall_teacher", "ref": ref, "title": t, "minutes": m}, "s", None, 0)
+def SW(ref, t, m, ty="recall_teacher"):
+    return ({"type": ty, "ref": ref, "title": t, "minutes": m}, "s", None, 0)
+AZ = "Azota: làm lại Đề ôn sát đề như thi thật (vào Đề thi → mở từng bài → bấm \"Làm lại trên Azota\") · câu sai quay lại app đọc mẹo"
 def SELF(m, t, kind="o"):
     return ({"type": "self", "title": t, "minutes": m}, kind, None, 0)
 REC = "RECALL"
@@ -83,8 +84,14 @@ P = {
                E(26), E(U(6, 1)), E(21, m=20), E(20, m=20),
                # Buổi 4 · 18h–21h: dò lại bài buổi 2–3 + ôn nhanh cả Đề ôn sát đề
                RL(25, why=BT), RL(U(5, 1), why=BT), RL(28, "26-50", why=BT), RL(27, why=BT), RL(U(6, 0), why=BT), RL(U(6, 1), why=BT),
-               SW("handout", "Tối: ôn nhanh cả Đề ôn sát đề của cô (đảo đáp án) · chỗ nào sai đọc lại mẹo", 30)],
-"2026-11-30": [REC, SW("handout", "Ôn nhanh Đề ôn sát đề của cô lần cuối (đảo đáp án) · chỗ nào sai đọc lại mẹo", 20)],
+               SW("handout", "Tối: ôn nhanh cả Đề ôn sát đề của cô (đảo đáp án) · chỗ nào sai đọc lại mẹo", 30),
+               # Tối 29/11 thêm 1 tiếng (đã học xong hết): câu sai + Đề ôn sát đề trên Azota
+               SW(None, "Bảng câu sai: làm lại các câu từng sai (sai nhiều xếp trước) đến khi đúng", 25, ty="wrong"),
+               SELF(35, AZ + " · làm cả 6 đề")],
+"2026-11-30": [REC,
+               SW(None, "Bảng câu sai: làm lại các câu từng sai đến khi đúng", 20, ty="wrong"),
+               SW("handout", "Ôn nhanh cả Đề ôn sát đề trong app (đảo đáp án) · chỗ nào sai đọc lại mẹo", 25),
+               SELF(25, AZ + " · làm cả 6 đề, mục tiêu từ 9 điểm mỗi đề")],
 }
 
 GAPS = [1, 3, 6, 12, 20]; KG = [1, 2, 4]
@@ -128,18 +135,22 @@ while d <= date(2026, 12, 1):
     BUDO = {**{f"2026-11-{d}": ("Bận", 0) for d in range(14, 26)},
             "2026-11-26": ("2 giờ 15 – 5 giờ sáng · sau đó đi học", 150),
             "2026-11-27": ("10 giờ sáng – 9 giờ tối (đã trừ ăn, nghỉ, giải lao)", 400),
-            "2026-11-28": ("7 giờ sáng – 9 giờ tối (đã trừ ăn, nghỉ, giải lao)", 460), "2026-11-29": ("2h–5h30 · 7h–11h · 12h30–16h · 18h–21h (đã trừ nghỉ giữa giờ)", 660),
-            "2026-11-30": ("Rảnh 2 tiếng · chỉ ôn, không học bài mới", 120)}
+            "2026-11-28": ("7 giờ sáng – 9 giờ tối (đã trừ ăn, nghỉ, giải lao)", 460), "2026-11-29": ("2h–5h30 · 7h–11h · 12h30–16h · 18h–21h · tối ôn thêm 1 tiếng (đã trừ nghỉ)", 720),
+            "2026-11-30": ("Rảnh 2 tiếng 30 · chỉ ôn, không học bài mới", 150)}
     if iso in BUDO: slot, bud = BUDO[iso]
     day = {"date": iso, "wd": WD[d.weekday()], "label": dlabel(d), "slot": slot, "budget": bud, "tasks": [], "new_words": []}
     if iso < "2026-11-14":
         day.update(slot="Đã qua", budget=0)
     elif iso == "2026-12-01":
-        day.update(slot="Sáng ôn nhẹ · chiều thi", budget=120)
-        day["tasks"] = [{"type": "recall", "title": "Sáng: nhắc lại câu đến hạn, tối đa 30 phút (không học câu mới)", "minutes": 30, "id_n": 200},
-                        {"type": "self", "title": "Sáng: lướt lại Đề ôn sát đề của cô (câu hay sai) + đọc ghi chú, viết ra giấy điều đang lo 10 phút", "minutes": 25, "id_n": 201},
-                        {"type": "exam_day", "title": "CHIỀU THI. Nghỉ ngơi, ăn trưa no, đến sớm. Làm câu dễ trước, không bỏ trống câu nào.", "minutes": 5, "id_n": 202}]
-        html.append([iso, 120, [[t["minutes"], "s" if t["type"] == "recall" else "o", t["title"]] for t in day["tasks"]], "Sáng ôn nhẹ · chiều thi"])
+        day.update(slot="Sáng 7h–10h ôn · 14h50 thi", budget=180)
+        day["tasks"] = [
+            {"type": "recall", "title": "Nhắc lại câu đến hạn, tối đa 40 phút (câu Đề ôn sát đề và câu hay sai trước) · không học câu mới", "minutes": 40, "id_n": 200},
+            {"type": "wrong", "title": "Bảng câu sai lần cuối: làm lại đến khi đúng hết", "minutes": 20, "id_n": 201},
+            {"type": "recall_teacher", "ref": "handout", "title": "Ôn Đề ôn sát đề trong app lần cuối (đảo đáp án) · chỗ nào sai đọc lại mẹo", "minutes": 30, "id_n": 202},
+            {"type": "self", "title": AZ + " · lần cuối, mục tiêu từ 9 điểm mỗi đề", "minutes": 30, "id_n": 203},
+            {"type": "self", "title": "Lướt lại mẹo 🔑 các câu vừa sai trên Azota + đọc 🍀 Bùa A+ · 10h dừng học, không học thêm", "minutes": 20, "id_n": 204},
+            {"type": "exam_day", "title": "CHIỀU THI 14h50. 11h ăn trưa vừa no, nghỉ ngơi · 12h tắm · 13h đi thi, đến sớm. Làm câu dễ trước, không bỏ trống câu nào.", "minutes": 5, "id_n": 205}]
+        html.append([iso, 180, [[t["minutes"], "s" if t["type"] in ("recall", "wrong", "recall_teacher") else "o", t["title"]] for t in day["tasks"]], "Sáng 7h–10h ôn · 10h dừng học · 14h50 thi"])
     else:
         rows = []
         seq = list(P[iso])
