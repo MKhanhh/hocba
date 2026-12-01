@@ -145,9 +145,9 @@ while d <= date(2026, 12, 1):
         day.update(slot="Sáng 7h–10h ôn · 14h50 thi", budget=180)
         day["tasks"] = [   # sáng thi: 1 lượt cả bộ câu → làm lại câu sai + chọn đại đủ 7 vòng
             {"type": "pass", "title": "Bước 1: làm 1 lượt cả 439 câu (Đề thi → 🔁 Làm lại câu sai hôm nay → Làm 1 lượt) · không chắc thì bấm 🎲 Chọn đại", "minutes": 115, "id_n": 210},
-            {"type": "redo", "title": "Bước 2: làm lại câu sai + câu chọn đại sáng nay đủ 7 vòng (đáp án đảo mỗi vòng) · 10h dừng học", "minutes": 60, "id_n": 211},
+            {"type": "redo", "title": "Bước 2: vào 🔁 Làm lại câu sai hôm nay, bấm từng bài trong danh sách, mỗi bài làm đủ 7 lần (làm xong 1 lần có thể sang bài khác) · 10h dừng học", "minutes": 60, "id_n": 211},
             {"type": "exam_day", "title": "CHIỀU THI 14h50. 11h ăn trưa vừa no, nghỉ ngơi · 12h tắm · 13h đi thi, đến sớm. Làm câu dễ trước, không bỏ trống câu nào.", "minutes": 5, "id_n": 212}]
-        html.append([iso, 180, [[t["minutes"], "s" if t["type"] in ("recall", "wrong", "recall_teacher", "pass", "redo") else "o", t["title"]] for t in day["tasks"]], "Sáng 7h–10h: 1 lượt 439 câu + làm lại câu sai 7 vòng · 10h dừng học · 14h50 thi"])
+        html.append([iso, 180, [[t["minutes"], "s" if t["type"] in ("recall", "wrong", "recall_teacher", "pass", "redo") else "o", t["title"]] for t in day["tasks"]], "Sáng 7h–10h: 1 lượt 439 câu + làm lại câu sai từng bài, mỗi bài 7 lần · 10h dừng học · 14h50 thi"])
     else:
         rows = []
         seq = list(P[iso])
