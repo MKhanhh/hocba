@@ -143,14 +143,11 @@ while d <= date(2026, 12, 1):
         day.update(slot="Đã qua", budget=0)
     elif iso == "2026-12-01":
         day.update(slot="Sáng 7h–10h ôn · 14h50 thi", budget=180)
-        day["tasks"] = [
-            {"type": "recall", "title": "Nhắc lại câu đến hạn, tối đa 40 phút (câu Đề ôn sát đề và câu hay sai trước) · không học câu mới", "minutes": 40, "id_n": 200},
-            {"type": "wrong", "title": "Bảng câu sai lần cuối: làm lại đến khi đúng hết", "minutes": 20, "id_n": 201},
-            {"type": "recall_teacher", "ref": "handout", "title": "Ôn Đề ôn sát đề trong app lần cuối (đảo đáp án) · chỗ nào sai đọc lại mẹo", "minutes": 30, "id_n": 202},
-            {"type": "self", "title": AZ + " · lần cuối, mục tiêu từ 9 điểm mỗi đề", "minutes": 30, "id_n": 203},
-            {"type": "self", "title": "Lướt lại mẹo 🔑 các câu vừa sai trên Azota + đọc 🍀 Bùa A+ · 10h dừng học, không học thêm", "minutes": 20, "id_n": 204},
-            {"type": "exam_day", "title": "CHIỀU THI 14h50. 11h ăn trưa vừa no, nghỉ ngơi · 12h tắm · 13h đi thi, đến sớm. Làm câu dễ trước, không bỏ trống câu nào.", "minutes": 5, "id_n": 205}]
-        html.append([iso, 180, [[t["minutes"], "s" if t["type"] in ("recall", "wrong", "recall_teacher") else "o", t["title"]] for t in day["tasks"]], "Sáng 7h–10h ôn · 10h dừng học · 14h50 thi"])
+        day["tasks"] = [   # sáng thi: 1 lượt cả bộ câu → làm lại câu sai + chọn đại đủ 7 vòng
+            {"type": "pass", "title": "Bước 1: làm 1 lượt cả 439 câu (Đề thi → 🔁 Làm lại câu sai hôm nay → Làm 1 lượt) · không chắc thì bấm 🎲 Chọn đại", "minutes": 115, "id_n": 210},
+            {"type": "redo", "title": "Bước 2: làm lại câu sai + câu chọn đại sáng nay đủ 7 vòng (đáp án đảo mỗi vòng) · 10h dừng học", "minutes": 60, "id_n": 211},
+            {"type": "exam_day", "title": "CHIỀU THI 14h50. 11h ăn trưa vừa no, nghỉ ngơi · 12h tắm · 13h đi thi, đến sớm. Làm câu dễ trước, không bỏ trống câu nào.", "minutes": 5, "id_n": 212}]
+        html.append([iso, 180, [[t["minutes"], "s" if t["type"] in ("recall", "wrong", "recall_teacher", "pass", "redo") else "o", t["title"]] for t in day["tasks"]], "Sáng 7h–10h: 1 lượt 439 câu + làm lại câu sai 7 vòng · 10h dừng học · 14h50 thi"])
     else:
         rows = []
         seq = list(P[iso])
