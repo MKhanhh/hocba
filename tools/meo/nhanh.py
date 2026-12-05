@@ -6,6 +6,47 @@ Sửa tay ở dict TAY nếu chữ máy chọn khó nhớ. Chạy: python3 tools
 import json, re, sys, pathlib
 EX = pathlib.Path("work/data/exams")
 IDS = list(range(20, 29)) + list(range(30, 42)) + list(range(57, 63))
+import os
+if os.environ.get("NHANH_IDS"):   # vd NHANH_IDS=63-67 (môn Tài chính)
+    _a, _b = map(int, os.environ["NHANH_IDS"].split("-")); IDS = list(range(_a, _b + 1))
+TAY_TCB = {   # môn Tài chính bền vững & Ngân hàng 2: chữ gợi ý dễ nhớ hơn (máy vẫn kiểm tra lại)
+"de63#1": ("weak company performance", "Poor risk management"), "de63#2": ("drinkable", "3%"),
+"de63#3": ("fluctuations in orders", "Bullwhip"), "de63#4": ("overproduction", "Disposal"),
+"de63#5": ("preventive maintenance", "fosters sustainability"), "de63#6": ("does NOT characterize", "standard and regulation"),
+"de63#7": ("demand exceeds expectations", "safety inventory"), "de63#8": ("predictable variations", "anticipation inventory"),
+"de63#9": ("NOT an advantage", "all are benefits"), "de63#10": ("avoiding a stockout", "Cycle service level"),
+"de63#11": ("global warming", "Logistics Service Providers"), "de63#12": ("purchasing category", "Components"),
+"de63#13": ("purchase order", "Types, Quantities, Prices"), "de63#14": ("NOT qualitative", "Regression"),
+"de63#15": ("delivery mode", "Route optimization"), "de63#17": ("one unit at a time", "Carbon footprint will increase"),
+"de63#18": ("inventory absorbs", "Level"), "de64#19": ("exactly the quantity demanded", "Chase"),
+"de64#20": ("Purchasing must ensure", "the sourcing process"), "de64#21": ("cost is a strategic", "Reduce inventory"),
+"de64#22": ("by sea", "most sustainable"), "de64#23": ("successive receipts", "cycle inventory"),
+"de64#24": ("contract come into existence", "the seller accepts the PO"), "de64#25": ("produced internally or purchased", "Make-or-buy"),
+"de64#26": ("transport modes operate", "Yes, without that knowledge"), "de64#27": ("warehouse facilities", "sustainable supply chain management"),
+"de64#29": ("released exceed", "inventory is depleted"), "de64#30": ("list of the components", "Bill of Materials"),
+"de64#31": ("what is to be made and when", "Master Production Schedule"), "de64#32": ("about forecasting", "Forecasts are rarely correct"),
+"de64#33": ("series of averages", "Moving Average"), "de64#34": ("ordering or setup costs", "order preparation"),
+"de64#36": ("micro challenge", "Managerial & organizational challenges"), "de66#34": ("micro challenge", "Managerial & organizational challenges"),
+"de65#2": ("positive influence", "Organizational commitment and job satisfaction"), "de65#3": ("fourth P", "Philanthropy"),
+"de65#4": ("achieves business sustainability", "for all stakeholders"), "de65#5": ("collaborate", "Lower administrative costs"),
+"de65#6": ("customers hold stronger", "switch suppliers frequently"), "de65#9": ("sustainable distribution concept", "Carbon footprint can be easily measured"),
+"de65#10": ("increasingly regarded", "assessing a firm's commitment"), "de65#11": ("provided by the ISO 26000", "Guidance"),
+"de65#12": ("Large retailers gain influence", "Power Shift"), "de65#13": ("No Poverty", "SDGs"),
+"de65#14": ("biggest challenges", "Hiring and retaining"), "de65#15": ("laying off workers", "Chase"),
+"de65#16": ("public participation", "A principle of Sustainable Development"), "de65#17": ("describes SDGs", "UN Sustainable Development Goals"),
+"de65#18": ("suppliers hold stronger", "rare earth elements"), "de66#19": ("shift in power", "Large retailer's low pricing"),
+"de66#20": ("Sustainability Index", "Distinctive brand differentiation"), "de66#21": ("industry experts", "Social Media"),
+"de66#22": ("customer engagement", "All three other options"), "de66#23": ("characterizes business sustainability", "All three other options"),
+"de66#24": ("customers a firm will target", "Business strategy"), "de66#25": ("hinder", "selective partnerships"),
+"de66#26": ("animal carts", "more than a transportation mode"), "de66#27": ("bulk discounts", "High"),
+"de66#28": ("average demand", "Level"), "de66#29": ("fill rate", "not over time"),
+"de66#30": ("smart combination", "most effective and efficient"), "de66#32": ("point-of-sale", "CRP"),
+"de66#35": ("three classes", "ABC analysis"), "de67#1": ("WEF", "10%"), "de67#2": ("million robots", "1.1"),
+"de67#3": ("food production", "byproduct of the main product"), "de67#4": ("cloud-based fleet management", "improves capacity use"),
+"de67#6": ("flexible manufacturing", "Integrated Cost Leadership/Differentiation"), "de67#7": ("competitive success", "technological"),
+"de67#8": ("information overload", "Extract meaningful information"), "de67#9": ("LSPs", "to become most sustainable"),
+"de67#10": ("cloud-based platforms", "SRM, Supplier Selection, Contracting"),
+}
 STOP = set("a an the to of in on at for and or but is are was were be been am i you he she it we they my your his her our their this that these those do does did not no ___ with as by from so if than then there here have has had will would can could should must may might me him them us what which who when where why how one very too".split())
 TAY = {   # "deNN#n": ("chữ ở câu hỏi", "chữ ở đáp án") – sửa tay cho dễ nhớ hơn (máy vẫn kiểm tra lại)
 "de20#3": ("special", "two"), "de20#4": ("except", "Campaigns"), "de21#6": ("designer", "bright"),
@@ -20,6 +61,7 @@ TAY = {   # "deNN#n": ("chữ ở câu hỏi", "chữ ở đáp án") – sửa 
 }
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from tim import T as _BDC   # biến đổi câu: dùng mẹo "tìm chữ" nhóm đã viết
+if os.environ.get("NHANH_IDS"): TAY.update(TAY_TCB)
 for _k, (_c, _f) in _BDC.items():
     if _k not in TAY: TAY[_k] = (" ... ".join(_c), " + ".join(_f))
 
@@ -120,9 +162,12 @@ def check(q, Q, cue, pk):
 def orig(text, gram):
     """Lấy lại đúng chữ gốc (hoa/thường, dấu phẩy, ’) trong câu cho dễ nhận ra."""
     toks = gram.split()
-    pat = r"[\s,;:.!?\"“”()-]*".join(r"_+" if t == "___" else re.escape(t).replace("'", "['’]") for t in toks)
+    pat = r"[\s,;:.!?\"“”()&/-]*".join(r"_+" if t == "___" else re.escape(t).replace("'", "['’]") for t in toks)
     m = re.search(r"(?<![\w'’])" + pat + r"(?![\w])", text, re.I)
-    return re.sub(r"\s+", " ", m.group(0).strip()) if m else gram
+    if not m: return gram
+    e = m.end()
+    while e < len(text) and (text[e] == "%" or (text[e] == ")" and "(" in text[m.start():e])): e += 1
+    return re.sub(r"\s+", " ", text[m.start():e].strip())
 
 def main():
     Q = load(); out = {}; bad = 0
