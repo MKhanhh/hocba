@@ -1,0 +1,1136 @@
+[
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 1,
+  "text": "Which of the following is a major factor contributing to weak company performance?",
+  "opts": [
+   "Effective contingency planning",
+   "Reliable financial controls",
+   "Poor risk management",
+   "Early detection of operational problems"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 2,
+  "text": "Roughly what share of the water on Earth is drinkable?",
+  "opts": [
+   "3%",
+   "15%",
+   "36%",
+   "1%"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 3,
+  "text": "Which effect explains why fluctuations in orders become larger as the orders move upstream through the supply chain?",
+  "opts": [
+   "Inventory pooling",
+   "Economies of scope",
+   "Learning curve",
+   "Bullwhip"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 4,
+  "text": "Which category covers inventory-related emissions from overproduction, obsolescence, and defective products?",
+  "opts": [
+   "Sales forecasting",
+   "Supplier contracting",
+   "Disposal",
+   "Route scheduling"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 5,
+  "text": "Which statement about preventive maintenance in transportation is accurate?",
+  "opts": [
+   "fosters sustainability through reduced Carbon Footprint",
+   "is undertaken exclusively to increase delivery distances",
+   "makes fuel consumption unrelated to equipment condition",
+   "requires waiting for equipment failure before servicing it"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 6,
+  "text": "Among sustainability micro challenges, which of the following does NOT characterize supplier challenges?",
+  "opts": [
+   "Repeated failures to meet agreed supplier quality levels",
+   "Supplier delays caused by unreliable capacity",
+   "Poor visibility into a supplier's sub-tier network",
+   "Unavailability of sustainability standard and regulation"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 7,
+  "text": "What is the term for inventory kept to address uncertainty when demand exceeds expectations?",
+  "opts": [
+   "display inventory",
+   "safety inventory",
+   "stock accumulated solely to prepare for a known shutdown",
+   "scrap stock"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 8,
+  "text": "What is the term for inventory accumulated to offset predictable variations in demand?",
+  "opts": [
+   "surplus from an accounting correction",
+   "inventory held against an unexpected spike only",
+   "anticipation inventory",
+   "inventory in a carrier's possession"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 9,
+  "text": "Which of the following is NOT an advantage offered by blockchain?",
+  "opts": [
+   "all are benefits",
+   "distributed verification",
+   "traceability of transactions",
+   "a tamper-evident history"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 10,
+  "text": "What is the term for the desired probability of avoiding a stockout throughout a single ordering cycle?",
+  "opts": [
+   "Inventory turnover ratio",
+   "Mean absolute forecast error",
+   "Order fulfilment lead time",
+   "Cycle service level (CSL)"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 11,
+  "text": "Which of the following industries contributes the most to both global warming and resource depletion?",
+  "opts": [
+   "Private tutoring providers",
+   "Independent translation agencies",
+   "Logistics Service Providers",
+   "Small accounting practices"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 12,
+  "text": "Which option correctly identifies a main purchasing category and the materials it covers?",
+  "opts": [
+   "indirect materials: Fabric sewn into the finished garment",
+   "direct materials: Components used to make finished goods",
+   "indirect materials: Microchips incorporated into a finished device",
+   "direct materials: Office supplies used by the finance team"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 13,
+  "text": "What information does a purchase order specify?",
+  "opts": [
+   "Employee pay rates and shift assignments",
+   "Customer complaints and return reasons",
+   "Equipment utilization and maintenance history",
+   "Types, Quantities, Prices, Other terms and conditions"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 14,
+  "text": "Which of the listed forecasting techniques is NOT qualitative?",
+  "opts": [
+   "Structured expert interviews",
+   "Judgment from experienced sales staff",
+   "A Delphi panel",
+   "Regression"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 15,
+  "text": "What should be the primary basis for selecting a delivery mode?",
+  "opts": [
+   "The size of the carrier's marketing budget",
+   "Existing vehicle branding",
+   "The order in which carriers submit quotes",
+   "Route optimization"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 16,
+  "text": "Which of the listed items serves as an input to supply?",
+  "opts": [
+   "List of product advertising messages",
+   "Production orders",
+   "Market research interviews",
+   "Customer complaint records"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 17,
+  "text": "When a distributor is permitted to order products one unit at a time, which of the following applies?",
+  "opts": [
+   "the number of individual shipments must fall",
+   "capacity utilization must improve on every trip",
+   "the environmental effect is always zero",
+   "the Carbon footprint will increase"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 18,
+  "text": "Which strategy keeps capacity, staffing, and output steady while inventory absorbs changes in demand?",
+  "opts": [
+   "Chase demand",
+   "Output pegged to monthly demand",
+   "Level",
+   "Capacity matching by period"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 19,
+  "text": "Which aggregate planning method produces exactly the quantity demanded in each period, during that same period?",
+  "opts": [
+   "Fixed-capacity smoothing",
+   "Level output planning",
+   "Chase",
+   "Production at average horizon demand"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 20,
+  "text": "Purchasing must ensure that which of the following is implemented operationally?",
+  "opts": [
+   "the sourcing process, to make a relevant impact",
+   "the reconciliation of all customer bank accounts",
+   "the redesign of the company's shareholder register",
+   "the valuation of every asset in the balance sheet"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 21,
+  "text": "How should a firm manage the quantity and location of inventory when cost is a strategic competitive priority?",
+  "opts": [
+   "Store duplicate buffer stocks at every depot",
+   "Choose the warehouse solely for its exterior design",
+   "Reduce inventory to make the firm more efficient",
+   "Increase all stock levels independent of demand"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 22,
+  "text": "Which statement applies to transportation by sea?",
+  "opts": [
+   "is the most sustainable transportation mode",
+   "requires no fuel on international routes",
+   "can serve any inland destination without another mode",
+   "always has the shortest delivery time"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 23,
+  "text": "What is the term for the average inventory used to meet demand between successive receipts of supplier shipments?",
+  "opts": [
+   "pipeline stock",
+   "surplus stock from cancelled orders",
+   "obsolete inventory",
+   "cycle inventory"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 24,
+  "text": "At which of the following points does a contract come into existence?",
+  "opts": [
+   "the buyer saves an internal draft purchase request",
+   "the buyer archives an unsubmitted requisition",
+   "the seller accepts the PO",
+   "the carrier receives a quote request"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 25,
+  "text": "What name is given to the decision about whether an item or service should be produced internally or purchased?",
+  "opts": [
+   "Order consolidation",
+   "Inventory reclassification",
+   "Make-or-buy",
+   "Capacity smoothing"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 26,
+  "text": "Must planners understand how different transport modes operate to achieve positive sustainability outcomes?",
+  "opts": [
+   "No, all modes have identical operating economics.",
+   "No, mode choice has no effect on energy use.",
+   "Yes, without that knowledge, planners cannot design the best network.",
+   "Yes, but only to determine the spelling of carrier names."
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 27,
+  "text": "Transport modes, warehouse facilities, stored goods, handling, and disposal are examples of what?",
+  "opts": [
+   "elements of personal income tax compliance",
+   "topics limited to retail price promotions",
+   "topics for sustainable supply chain management",
+   "indicators of advertising reach"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 28,
+  "text": "Using inventory, staffing changes, overtime, idle time, and subcontracting are examples of what?",
+  "opts": [
+   "Aggregate planning strategies",
+   "Retail merchandising tactics",
+   "Financial reporting controls",
+   "Capital structure decisions"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 29,
+  "text": "If the quantities of materials, parts, or finished goods released exceed the quantities received, what follows?",
+  "opts": [
+   "then closing inventory exceeds opening inventory",
+   "then inventory is depleted",
+   "then opening and closing stocks are equal",
+   "then the surplus received is added to stock"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 30,
+  "text": "What is the name for a list of the components, ingredients, and materials required to manufacture a product?",
+  "opts": [
+   "Cycle count report",
+   "Purchase requisition",
+   "Routing sheet",
+   "Bill of Materials, BOM"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 31,
+  "text": "Which of the following is the product-specific output of production planning that states what is to be made and when?",
+  "opts": [
+   "Finished-goods inventory transaction log",
+   "Master Production Schedule, MPS",
+   "Supplier performance report",
+   "List of material components"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 32,
+  "text": "Which of the following statements about forecasting is true?",
+  "opts": [
+   "Forecasts are exact whenever enough historical data are used.",
+   "Forecasts are rarely correct.",
+   "Individual item forecasts are always more accurate than aggregate forecasts",
+   "Forecast accuracy never declines as the forecast horizon extends."
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 33,
+  "text": "Which quantitative forecasting method uses a series of averages and is appropriate when there is little or no trend?",
+  "opts": [
+   "Causal regression",
+   "Moving Average (MA)",
+   "Single-period naive forecasting",
+   "Trend extrapolation"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 34,
+  "text": "Which of the following expenses are classified as ordering or setup costs?",
+  "opts": [
+   "Purchase or Production order preparation",
+   "Loss in value while goods remain on a shelf",
+   "Insurance for inventory already in storage",
+   "Storage rent per unit per month"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 35,
+  "text": "Which of the listed items serves as an input to demand?",
+  "opts": [
+   "Internal work centre schedules",
+   "Approved staffing rosters",
+   "Warehouse aisle dimensions",
+   "Actual orders"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 1",
+  "n": 36,
+  "text": "Which of the following represents a micro challenge to a sustainable supply chain?",
+  "opts": [
+   "Global economic integration",
+   "Worldwide trade liberalization",
+   "An international commodity price shock",
+   "Managerial & organizational challenges"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 1,
+  "text": "Which of the following is a focus of Customer Relationship Management?",
+  "opts": [
+   "Customer loyalty",
+   "Supplier qualification",
+   "Warehouse slotting",
+   "Production sequencing"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 2,
+  "text": "Which pair of factors is associated with effective outcomes and a positive influence on organizational performance?",
+  "opts": [
+   "Communication breakdown and persistent turnover",
+   "Unclear responsibilities and low engagement",
+   "Organizational commitment and job satisfaction",
+   "Role ambiguity and frequent conflict"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 3,
+  "text": "Beyond profit, planet, and people, which fourth P does the course add to spread the benefits of the triple bottom line?",
+  "opts": [
+   "Productivity",
+   "Philanthropy",
+   "Pricing",
+   "Positioning"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 4,
+  "text": "Which of the following describes how a company achieves business sustainability?",
+  "opts": [
+   "Limits its sustainability efforts to a single publicity campaign",
+   "Uses shareholder returns as its sole measure of success",
+   "Establishes & executes sustainable benefits for all stakeholders",
+   "Increases output regardless of environmental costs"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 5,
+  "text": "What is a common outcome when buyers and sellers collaborate?",
+  "opts": [
+   "Lower administrative costs for both buyer & seller.",
+   "More time spent reconciling routine transactions",
+   "Less visibility of agreed delivery schedules",
+   "More duplicate documentation"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 6,
+  "text": "In which of the following situations do customers hold stronger bargaining power?",
+  "opts": [
+   "Switching requires costly redesign and recertification",
+   "There is only one qualified seller",
+   "Every practical supplier is protected by a patent",
+   "They switch suppliers frequently based on lowest cost."
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 7,
+  "text": "Which of the following outcomes has deregulation brought to consumers?",
+  "opts": [
+   "Fewer available service providers by design",
+   "The removal of customer choice among competing providers",
+   "A mandatory uniform price for all providers",
+   "Lower prices"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 8,
+  "text": "Equal opportunity belongs to which of the three pillars of sustainability performance?",
+  "opts": [
+   "Environmental performance",
+   "Social",
+   "Economic performance",
+   "Financial reporting"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 9,
+  "text": "When partners establish an effective, sustainable distribution concept, which of the following applies?",
+  "opts": [
+   "route performance can be evaluated without tracking shipments",
+   "each distributor must use a separate accounting year",
+   "plans can be implemented without any data exchange",
+   "the Carbon footprint can be easily measured and controlled"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 10,
+  "text": "ISO 26000 is increasingly regarded as an approach for which of the following?",
+  "opts": [
+   "setting accounting depreciation rates",
+   "certifying compliance with payroll tax law",
+   "assessing a firm's commitment to sustainability and overall performance",
+   "calculating import tariffs"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 11,
+  "text": "Which of the following is provided by the ISO 26000 standards?",
+  "opts": [
+   "Life Cycle Assessment",
+   "Social Responsibility Certification",
+   "Guidance on a company's Social Responsibility",
+   "Environmental Auditing & Performance"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 12,
+  "text": "Large retailers gain influence and focus on distribution costs and everyday low prices. What macro challenge is this?",
+  "opts": [
+   "Deregulation",
+   "Power Shift in the Supply Chain",
+   "The Empowered Consumer",
+   "Globalization"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 13,
+  "text": "No Poverty, Zero Hunger, Gender Equality, Climate Action, and Life on Land belong to which of the following groups?",
+  "opts": [
+   "SDGs, Sustainable Development Goals",
+   "ZD, Zero Defects",
+   "CPFR, Collaborative Planning, Forecasting, and Replenishment",
+   "TOC, Theory of constraints"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 14,
+  "text": "Which of the following represents one of the biggest challenges companies face today?",
+  "opts": [
+   "Infrastructure issues",
+   "Global warming",
+   "Government regulations",
+   "Hiring and retaining qualified employees"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 15,
+  "text": "Which strategy matches output to demand by varying machine capacity or hiring and laying off workers?",
+  "opts": [
+   "Optimal",
+   "Chase",
+   "Collaborative",
+   "Level"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 16,
+  "text": "How is the promotion of public participation classified?",
+  "opts": [
+   "A principle of Sustainable Development",
+   "One of Sustainability’s required ‘3 Pillars’",
+   "Political Action Committee",
+   "A social construct for understanding Sustainability"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 17,
+  "text": "Which statement accurately describes SDGs?",
+  "opts": [
+   "Have no specific measures",
+   "Primarily target developing countries",
+   "Are UN Sustainable Development Goals",
+   "Are Socially Desirable Guides"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 18,
+  "text": "In which situation do suppliers hold stronger bargaining power?",
+  "opts": [
+   "They have extra inventory to sell at a discount.",
+   "They are selling commodities.",
+   "They are a small part of the buyers’ total purchases.",
+   "They deal in rare earth elements."
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 19,
+  "text": "Which of the following is the main reason for the shift in power within the supply chain?",
+  "opts": [
+   "Large retailer's low pricing",
+   "Less competition",
+   "Better informed consumers",
+   "Global competition"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 20,
+  "text": "Walmart's Sustainability Index shares supplier product information with shoppers. What does this illustrate?",
+  "opts": [
+   "Quality at the source",
+   "Distinctive brand differentiation",
+   "Low price justification",
+   "Image enhancement"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 21,
+  "text": "Which way of gathering requirements can be regarded as collecting information from industry experts?",
+  "opts": [
+   "Billboards",
+   "Magazines",
+   "Social Media",
+   "None of the other options"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 22,
+  "text": "Which of the following illustrates customer engagement within a circular economy model?",
+  "opts": [
+   "Offering incentive for customer to return product after use",
+   "Making it easy to return products that do not meet customers’ needs",
+   "Leasing your product to customer",
+   "All three other options"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 23,
+  "text": "Which of the following statements characterizes business sustainability?",
+  "opts": [
+   "All three other options describe business sustainability",
+   "Long-term growth creates lasting benefits for many stakeholder groups.",
+   "They are focusing on driving growth with more benefits for more people",
+   "Successful businesses still earn profits and seek to broaden benefits."
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 24,
+  "text": "Which type of strategy determines the customers a firm will target?",
+  "opts": [
+   "Sustainable strategy",
+   "Business strategy",
+   "Execution strategy",
+   "Functional strategy"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 25,
+  "text": "Which of the following actions would hinder progress toward a circular economy model?",
+  "opts": [
+   "executive management buy-in",
+   "selective partnerships with specialized suppliers",
+   "responding to customer feedback",
+   "committing to innovative product design"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 26,
+  "text": "Which statement best describes animal carts?",
+  "opts": [
+   "should be prohibited",
+   "are more than a transportation mode in developing countries",
+   "are most sustainable",
+   "are the best modes regarding costs vs. capacity utilisation"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 27,
+  "text": "Service, setup and ordering costs, labor and equipment use, freight and bulk discounts create what inventory pressure?",
+  "opts": [
+   "Conditional",
+   "Low",
+   "High",
+   "Aggregate"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 28,
+  "text": "Which aggregate planning method sets output at the average demand across the planning horizon?",
+  "opts": [
+   "Level",
+   "Chase",
+   "Collaborative",
+   "Optimal"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 29,
+  "text": "Which statement applies to fill rate as an inventory performance measure?",
+  "opts": [
+   "should be measured in units, days of demand, and financial value.",
+   "is average inventory divided by the cost of goods sold or sales",
+   "is averaged across a specified number of demand units, not over time",
+   "is the fraction of inventory older than a specified obsolescence date"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 30,
+  "text": "Which statement describes the smart combination and coordination of transportation modes?",
+  "opts": [
+   "is old fashioned, as new modes are emerging",
+   "is increasing complexity",
+   "makes it difficult to better steer the chain and sustainability",
+   "is the most effective and efficient way"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 31,
+  "text": "Which company has started applying circular economy practices to electronic waste?",
+  "opts": [
+   "Dell",
+   "Apple",
+   "Amazon",
+   "Patagonia"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 32,
+  "text": "Which program uses a retailer's point-of-sale data or warehouse withdrawals to trigger supplier replenishment?",
+  "opts": [
+   "EOQ--Economic ordering quantities programs",
+   "CRP--Continuous replenishment programs",
+   "VMI--Vendor managed inventory programs",
+   "MRP--Material requirements planning program"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 33,
+  "text": "Which of the listed items serves as an input to demand?",
+  "opts": [
+   "inventory",
+   "Production orders",
+   "Common components across multiple products",
+   "Actual orders"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 34,
+  "text": "Which of the following represents a micro challenge to a sustainable supply chain?",
+  "opts": [
+   "Deregulation",
+   "Globalization",
+   "Managerial & organizational challenges",
+   "The empowered consumer"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 2",
+  "n": 35,
+  "text": "Which inventory control technique groups items into three classes by dollar volume, usage or similar criteria?",
+  "opts": [
+   "MRP analysis",
+   "EOQ analysis",
+   "MPS analysis",
+   "ABC analysis"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 1,
+  "text": "In the cited WEF report, what share of GDP was expected to be stored on blockchain and similar technologies by 2025?",
+  "opts": [
+   "10%",
+   "15%",
+   "5%",
+   "20%"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 2,
+  "text": "In the cited IFR data, machines do 80% of car manufacturing work. How many million robots are working worldwide?",
+  "opts": [
+   "1.1",
+   "5",
+   "10",
+   "15"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 3,
+  "text": "As world population rises, which example best illustrates an innovative circular process in food production?",
+  "opts": [
+   "Using composting to recover wastes",
+   "Extracting recyclable materials from packaging",
+   "Using a byproduct of the main product(x) to generate product (y)",
+   "Extend product shelf life using biotechnology or preservatives"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 4,
+  "text": "Which statement describes the role of cloud-based fleet management?",
+  "opts": [
+   "reduces capacity and empty miles to improve equipment efficiency",
+   "improves capacity use and overall efficiency, reducing empty miles",
+   "is relevant for LSPs only, to improve revenue",
+   "helps to manage empty miles with less equipment efficiency"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 5,
+  "text": "How is design for remanufacturing best characterized?",
+  "opts": [
+   "A sustainable manufacturing goal",
+   "Scarce resource requirement",
+   "Requirement of Lean practices",
+   "Common in the agricultural industry"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 6,
+  "text": "Which supply chain strategy is best supported by flexible manufacturing, CRM networks and total quality management?",
+  "opts": [
+   "Focused",
+   "Integrated Cost Leadership/Differentiation",
+   "Niche Markets",
+   "Multi-national"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 7,
+  "text": "In many industries, which type of innovation has become the leading driver of competitive success?",
+  "opts": [
+   "process",
+   "thought",
+   "project",
+   "technological"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 8,
+  "text": "What have managers been required to do in response to information overload?",
+  "opts": [
+   "Extract meaningful information from all the data",
+   "Hire more data analysts",
+   "Read reams of reports",
+   "Make uninformed decisions"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 9,
+  "text": "Why do logistics service providers (LSPs) need to invest in and pursue innovation?",
+  "opts": [
+   "to become most sustainable and still cost efficient, to outrun competition",
+   "to improve the cash flow",
+   "Innovation is not the task of the LSP, but the shipping companies",
+   "because they cannot influence sustainability directly"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 10,
+  "text": "Modern cloud-based platforms are available for which of the following?",
+  "opts": [
+   "Sourcing, SRM, Sustainability",
+   "Sourcing, Sustainability, Supplier Selection",
+   "Sourcing, including SRM, CRM, Supplier Selection, Contracting",
+   "Sourcing, including SRM, Supplier Selection, Contracting"
+  ],
+  "red": [
+   "D"
+  ]
+ }
+]
