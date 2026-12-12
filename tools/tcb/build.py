@@ -1,4 +1,4 @@
-"""Dựng 81 câu Tài chính bền vững & Ngân hàng 2 vào app (thay toàn bộ đề Anh văn).
+"""Dựng 103 câu Tài chính bền vững & Ngân hàng 2 vào app (thay toàn bộ đề Anh văn).
 Chạy: python3 tools/tcb/build.py   (đọc tools/tcb/questions.json + content1/2.py → work/data/...)"""
 import json, re, sys, pathlib
 H = pathlib.Path(__file__).parent; W = H.parent.parent / "work" / "data"
@@ -7,8 +7,10 @@ from content1 import C1
 from content2 import C2, C3
 CT = {**C1, **C2, **C3}
 Q = json.loads((H / "questions.json").read_text())
-# 5 bài: Chương 1 câu 1–18, 19–36 · Chương 2 câu 1–18, 19–35 · Chương 3 câu 1–10
-BAI = [(63, 1, 1, 18), (64, 1, 19, 36), (65, 2, 1, 18), (66, 2, 19, 35), (67, 3, 1, 10)]
+# 6 bài học (mỗi chương chia đôi) + 3 bài chương đầy đủ để dò lại nhanh
+BAI = [(63, 1, 1, 18), (64, 1, 19, 36), (65, 2, 1, 18), (66, 2, 19, 35), (67, 3, 1, 16), (68, 3, 17, 32),
+       (69, 1, 1, 36), (70, 2, 1, 35), (71, 3, 1, 32)]
+FULL = {69, 70, 71}
 NOTE = "Trắc nghiệm Tài chính bền vững và Ngân hàng 2 · đáp án theo chữ đỏ trong file của bạn."
 def nz(s): return re.sub(r"[^a-z0-9%]", "", s.lower().replace("’", "'"))
 bad = 0; meo = {}; index = []
@@ -36,7 +38,7 @@ for num, ch, a, b in BAI:
                    "short": tip, "easy": tip, "super": "", "why_not": [], "tip": tip,
                    "read_aloud": x["opts"][ai], "g": "", "teacher": f"Chương {ch} · câu {x['n']}"})
         meo[f"de{num}#{x['n']}"] = tip
-    name = f"Chương {ch} · câu {a}–{b}" if ch != 3 else "Chương 3 · câu 1–10"
+    name = f"📘 Chương {ch} đầy đủ · {len(qs)} câu (dò lại nhanh)" if num in FULL else f"Chương {ch} · câu {a}–{b}"
     ex = {"id": f"de{num}", "num": num, "name": name, "kind": "fin", "note": NOTE, "source": "builtin", "complete": True, "questions": qs}
     (W / "exams" / f"de{num}.json").write_text(json.dumps(ex, ensure_ascii=False, indent=1))
     index.append({"id": f"de{num}", "num": num, "name": name, "kind": "fin", "count": len(qs)})

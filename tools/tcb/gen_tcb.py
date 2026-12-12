@@ -1,5 +1,5 @@
-"""Lịch ôn môn Tài chính bền vững & Ngân hàng 2 (6–10/12/2026) → work/data/schedule.json + tools/tcb/D.json.
-Mỗi ngày 1 chương, khoảng 1 tiếng. Thi Thứ 5, 10/12."""
+"""Lịch ôn môn Tài chính bền vững & Ngân hàng 2 (12–17/12/2026) → work/data/schedule.json + tools/tcb/D.json.
+Mỗi ngày 1 chương, khoảng 1 tiếng. Thi chiều Thứ 5, 17/12."""
 import json, pathlib
 from datetime import date, timedelta
 H = pathlib.Path(__file__).parent; W = H.parent.parent / "work" / "data"
@@ -12,22 +12,23 @@ def RL(n, m, why="dò lại bài hôm trước"): return {"type": "relearn", "re
 GUIDE = {"type": "self", "guide": True, "title": "Đọc 4 bước làm 1 câu trước khi học bài mới (1 phút)", "minutes": 2}
 def REC(m, t="Nhắc lại câu đến hạn (đáp án đã đảo)"): return {"type": "recall", "title": t, "minutes": m}
 REDO = lambda m: {"type": "redo", "title": "🔁 Làm lại câu sai + câu 🎲 chọn đại hôm nay (Đề thi → 🔁 Làm lại câu sai hôm nay, bấm từng bài)", "minutes": m}
-PASS = lambda m: {"type": "pass", "title": "Làm 1 lượt cả 81 câu (Đề thi → 🔁 Làm lại câu sai hôm nay → Làm 1 lượt) · không chắc thì bấm 🎲 Chọn đại", "minutes": m}
+PASS = lambda m: {"type": "pass", "title": "Làm 1 lượt cả 103 câu (Đề thi → 🔁 Làm lại câu sai hôm nay → Làm 1 lượt) · không chắc thì bấm 🎲 Chọn đại", "minutes": m}
 P = {
-"2026-12-06": ("1 tiếng · Chương 1 (36 câu)", 60, [GUIDE, E(63, 22), E(64, 22), REDO(14)]),
-"2026-12-07": ("1 tiếng · Chương 2 (35 câu)", 60, [REC(10, "Nhắc lại câu Chương 1 đến hạn (đáp án đã đảo)"), E(65, 20), E(66, 20), REDO(10)]),
-"2026-12-08": ("1 tiếng · Chương 3 (10 câu) + ôn Chương 1–2", 60, [REC(20, "Nhắc lại câu Chương 1–2 đến hạn (đáp án đã đảo)"), E(67, 15), RL(63, 8, "ôn lại"), RL(65, 8, "ôn lại"), REDO(9)]),
-"2026-12-09": ("1 tiếng · ôn cả 81 câu", 60, [REC(10), PASS(30), REDO(20)]),
-"2026-12-10": ("Ngày thi · chỉ ôn nhẹ", 30, [REC(10, "Nhắc lại câu đến hạn, tối đa 10 phút (không học câu mới)"),
+"2026-12-12": ("1 tiếng · Chương 1 (36 câu, chia 2 nửa)", 60, [GUIDE, E(63, 22), E(64, 22), REDO(14)]),
+"2026-12-13": ("1 tiếng · Chương 2 (35 câu, chia 2 nửa)", 60, [REC(10, "Nhắc lại câu Chương 1 đến hạn (đáp án đã đảo)"), E(65, 20), E(66, 20), REDO(10)]),
+"2026-12-14": ("1 tiếng · Chương 3 (32 câu, chia 2 nửa)", 60, [REC(10, "Nhắc lại câu Chương 1–2 đến hạn (đáp án đã đảo)"), E(67, 20), E(68, 20), REDO(10)]),
+"2026-12-15": ("1 tiếng · dò lại Chương 1 và 2", 60, [REC(10), RL(69, 22, "dò lại"), RL(70, 22, "dò lại"), REDO(6)]),
+"2026-12-16": ("1 tiếng · dò lại Chương 3 + làm cả 103 câu", 60, [REC(5), RL(71, 20, "dò lại"), PASS(25), REDO(10)]),
+"2026-12-17": ("Ngày thi (thi buổi chiều) · sáng ôn nhẹ 30 phút", 30, [REC(10, "Nhắc lại câu đến hạn, tối đa 10 phút (không học câu mới)"),
                {"type": "redo", "title": "🔥 Làm nhanh câu sai nhiều nhất (Đề thi → 🔁 Làm lại câu sai hôm nay → 🔥)", "minutes": 15},
-               {"type": "exam_day", "title": "HÔM NAY THI. Ăn uống đầy đủ, đến sớm. Làm câu dễ trước, không bỏ trống câu nào.", "minutes": 5}]),
+               {"type": "exam_day", "title": "CHIỀU NAY THI. Ăn trưa đầy đủ, đến sớm. Làm câu dễ trước, không bỏ trống câu nào.", "minutes": 5}]),
 }
-NOTE = {"2026-12-06": "Chương 1", "2026-12-07": "Chương 2", "2026-12-08": "Chương 3 + ôn 1–2", "2026-12-09": "Ôn cả 81 câu", "2026-12-10": "Thi"}
+NOTE = {"2026-12-12": "Chương 1", "2026-12-13": "Chương 2", "2026-12-14": "Chương 3", "2026-12-15": "Dò lại Ch1–2", "2026-12-16": "Dò lại Ch3 + cả 103 câu", "2026-12-17": "Thi (chiều)"}
 out, D = [], []
-d = date(2026, 11, 30)
-while d <= date(2026, 12, 13):
+d = date(2026, 12, 7)
+while d <= date(2026, 12, 20):
     iso = d.isoformat()
-    slot, bud, tasks = P.get(iso, ("Chưa có lịch" if iso < "2026-12-06" else "Sau ngày thi", 0, []))
+    slot, bud, tasks = P.get(iso, ("Chưa có lịch" if iso < "2026-12-12" else "Sau ngày thi", 0, []))
     ts = [{**t, "id_n": 300 + i} for i, t in enumerate(tasks)]
     tot = sum(t["minutes"] for t in ts)
     if tot > bud: print("VƯỢT", iso, tot, bud)

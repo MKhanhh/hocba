@@ -10,7 +10,7 @@ import os
 if os.environ.get("NHANH_IDS"):   # vd NHANH_IDS=63-67 (môn Tài chính)
     _a, _b = map(int, os.environ["NHANH_IDS"].split("-")); IDS = list(range(_a, _b + 1))
 TAY_TCB = {   # môn Tài chính bền vững & Ngân hàng 2: chữ gợi ý dễ nhớ hơn (máy vẫn kiểm tra lại)
-"de63#1": ("weak company performance", "Poor risk management"), "de63#2": ("drinkable", "3%"),
+"de63#1": ("weak company performance", "Poor risk management"), "de63#2": ("drinkable", "1%"),
 "de63#3": ("fluctuations in orders", "Bullwhip"), "de63#4": ("overproduction", "Disposal"),
 "de63#5": ("preventive maintenance", "fosters sustainability"), "de63#6": ("does NOT characterize", "standard and regulation"),
 "de63#7": ("demand exceeds expectations", "safety inventory"), "de63#8": ("predictable variations", "anticipation inventory"),
@@ -34,8 +34,8 @@ TAY_TCB = {   # môn Tài chính bền vững & Ngân hàng 2: chữ gợi ý d�
 "de65#12": ("Large retailers gain influence", "Power Shift"), "de65#13": ("No Poverty", "SDGs"),
 "de65#14": ("biggest challenges", "Hiring and retaining"), "de65#15": ("laying off workers", "Chase"),
 "de65#16": ("public participation", "A principle of Sustainable Development"), "de65#17": ("describes SDGs", "UN Sustainable Development Goals"),
-"de65#18": ("suppliers hold stronger", "rare earth elements"), "de66#19": ("shift in power", "Large retailer's low pricing"),
-"de66#20": ("Sustainability Index", "Distinctive brand differentiation"), "de66#21": ("industry experts", "Social Media"),
+"de65#18": ("suppliers hold stronger", "rare earth elements"), "de66#19": ("shift in power", "Better informed consumers"),
+"de66#20": ("Sustainability Index", "Image enhancement"), "de66#21": ("industry experts", "None of the other options"),
 "de66#22": ("customer engagement", "All three other options"), "de66#23": ("characterizes business sustainability", "All three other options"),
 "de66#24": ("customers a firm will target", "Business strategy"), "de66#25": ("hinder", "selective partnerships"),
 "de66#26": ("animal carts", "more than a transportation mode"), "de66#27": ("bulk discounts", "High"),
@@ -46,7 +46,22 @@ TAY_TCB = {   # môn Tài chính bền vững & Ngân hàng 2: chữ gợi ý d�
 "de67#6": ("flexible manufacturing", "Integrated Cost Leadership/Differentiation"), "de67#7": ("competitive success", "technological"),
 "de67#8": ("information overload", "Extract meaningful information"), "de67#9": ("LSPs", "to become most sustainable"),
 "de67#10": ("cloud-based platforms", "SRM, Supplier Selection, Contracting"),
+"de67#11": ("influential paradigms", "Lean Manufacturing"), "de67#12": ("smart services", "Edge Analytics"),
+"de67#13": ("sustainable warehouse", "electric vehicles"), "de67#14": ("next stage", "Inventory optimization"),
+"de67#15": ("blockchain in purchasing", "transparency and efficiency"), "de67#16": ("supported through", "supplier selection"),
+"de68#17": ("greatest contribution", "Electric Vehicles"), "de68#18": ("peer-to-peer", "blockchain"),
+"de68#19": ("dependent-demand", "Material Requirements Planning"), "de68#20": ("component of innovation", "Knowledge"),
+"de68#21": ("NOT an advantage", "all are benefits"), "de68#22": ("classified as a branch", "machine learning"),
+"de68#23": ("sustainable supply chain program", "Innovation"), "de68#24": ("technically and commercially", "All are important"),
+"de68#25": ("garment", "recover waste"), "de68#26": ("risk", "Bias"),
+"de68#27": ("99% accurate", "Inventory Records"), "de68#28": ("Cradle-to-Cradle", "All three"),
+"de68#29": ("lean manufacturing", "Standard methods"), "de68#30": ("NOT normally", "fresh inputs"),
+"de68#31": ("made and when", "Master Production Schedule"), "de68#32": ("carbon emissions", "GPS"),
 }
+# bài chương đầy đủ (de69–71) dùng lại chữ gợi ý của bài nửa chương
+for _k, _v in list(TAY_TCB.items()):
+    _e, _n = _k.split("#"); _c = {"de63": 69, "de64": 69, "de65": 70, "de66": 70, "de67": 71, "de68": 71}.get(_e)
+    if _c: TAY_TCB.setdefault(f"de{_c}#{_n}", _v)
 STOP = set("a an the to of in on at for and or but is are was were be been am i you he she it we they my your his her our their this that these those do does did not no ___ with as by from so if than then there here have has had will would can could should must may might me him them us what which who when where why how one very too".split())
 TAY = {   # "deNN#n": ("chữ ở câu hỏi", "chữ ở đáp án") – sửa tay cho dễ nhớ hơn (máy vẫn kiểm tra lại)
 "de20#3": ("special", "two"), "de20#4": ("except", "Campaigns"), "de21#6": ("designer", "bright"),

@@ -24,7 +24,7 @@
    "1%"
   ],
   "red": [
-   "A"
+   "D"
   ]
  },
  {
@@ -766,7 +766,7 @@
    "Global competition"
   ],
   "red": [
-   "A"
+   "C"
   ]
  },
  {
@@ -780,7 +780,7 @@
    "Image enhancement"
   ],
   "red": [
-   "B"
+   "D"
   ]
  },
  {
@@ -794,7 +794,7 @@
    "None of the other options"
   ],
   "red": [
-   "C"
+   "D"
   ]
  },
  {
@@ -1131,6 +1131,314 @@
   ],
   "red": [
    "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 11,
+  "text": "Which of the following has been one of the most influential paradigms in manufacturing?",
+  "opts": [
+   "One-piece-flow",
+   "Quick Response",
+   "Lean Manufacturing",
+   "Set-up reduction"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 12,
+  "text": "What brings together network computing, storage and application capabilities to deliver smart services?",
+  "opts": [
+   "Edge Analytics",
+   "Enterprise computing",
+   "Data",
+   "Cloud computing"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 13,
+  "text": "Which of the following is an example of a sustainable warehouse practice?",
+  "opts": [
+   "Hiring more people",
+   "Centralized storage",
+   "Switching to a fully automated storage/retrieval system",
+   "Use of electric vehicles"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 14,
+  "text": "What is the next stage of inventory management for warehouse managers, supply chain managers and buyers?",
+  "opts": [
+   "Replenishment",
+   "Inventory optimization",
+   "Demand forecasting",
+   "Demand volitivity"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 15,
+  "text": "Which statement describes the use of blockchain in purchasing?",
+  "opts": [
+   "helps to improve product quality with the suppliers",
+   "Blockchain cannot be used in purchasing because it is only middleware",
+   "can improve transparency and efficiency",
+   "can substitute the ERP system in place"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 16,
+  "text": "Which of the following can be supported through the use of blockchain?",
+  "opts": [
+   "the implementation of a sourcing platform for quality & pricing",
+   "the purchasing process, to ensure cost improvement",
+   "the supplier selection through performance feedback and data availability",
+   "the price negotiation with the suppliers"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 17,
+  "text": "Which of the following would make the greatest contribution to improving sustainability?",
+  "opts": [
+   "Drones",
+   "Electric Vehicles",
+   "Diesel fuel powered trucks",
+   "Barges"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 18,
+  "text": "Which emerging technology can also be described as a peer-to-peer network?",
+  "opts": [
+   "edge computing",
+   "blockchain",
+   "robotics",
+   "drones"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 19,
+  "text": "Which system helps manufacturers manage dependent-demand inventory and schedule replenishment orders?",
+  "opts": [
+   "Material Requirements Planning, MRP",
+   "Bill of Material, BOM",
+   "Maximum Material Condition. MMC",
+   "Master Production Schedule, MPS"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 20,
+  "text": "Which of the following is a crucial component of innovation?",
+  "opts": [
+   "Documentation",
+   "Payback",
+   "Project planning",
+   "Knowledge"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 21,
+  "text": "Which of the following is NOT an advantage offered by blockchain?",
+  "opts": [
+   "transparency",
+   "all are benefits",
+   "immutability",
+   "security"
+  ],
+  "red": [
+   "B"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 22,
+  "text": "Within the field of artificial intelligence, which of the following is classified as a branch?",
+  "opts": [
+   "robotics",
+   "all are subsets of Artificial Intelligence",
+   "blockchain",
+   "machine learning"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 23,
+  "text": "Which of the following is an essential element of a sustainable supply chain program?",
+  "opts": [
+   "Cost cutting",
+   "Faster deliveries",
+   "Innovation",
+   "Increased Revenue"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 24,
+  "text": "Which factor helps maximize the likelihood that an innovation project will succeed both technically and commercially?",
+  "opts": [
+   "A well-crafted innovation strategy",
+   "An in-depth understanding of the dynamics of innovation",
+   "A well-designed processes for implementing the innovation strategy",
+   "All are important"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 25,
+  "text": "During a pandemic, which action offers the garment industry the best way to move toward circular economy practices?",
+  "opts": [
+   "generate masks from new sources of fabric to expedite supply and delivery",
+   "stop product returns or make them slower for customers",
+   "recover waste from garment sewing to make masks",
+   "do not generate masks as they contribute to water and capital use"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 26,
+  "text": "Which of the following is a primary risk associated with artificial intelligence?",
+  "opts": [
+   "Adoption",
+   "Scale",
+   "Cost",
+   "Bias"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 27,
+  "text": "Which item must be approximately 99% accurate for MRP, or another dependent demand system, to function correctly?",
+  "opts": [
+   "Inventory Records",
+   "Maximum Material Condition, MMC",
+   "Bill of Materials, BOM",
+   "Master Production Schedule, MPS"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 28,
+  "text": "Which option describes the Cradle-to-Cradle approach to design?",
+  "opts": [
+   "Production only uses harmless technical or biological nutrients",
+   "All power comes from renewable sources only",
+   "Waste re-enters the system as a technical or biological nutrients",
+   "All three other options"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 29,
+  "text": "Which of the following is called for by the philosophy of lean manufacturing?",
+  "opts": [
+   "Air emissions & waste water discharge",
+   "Customized approaches",
+   "Design for the Environment (DtF)",
+   "Standard methods & tools"
+  ],
+  "red": [
+   "D"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 30,
+  "text": "Which practice would NOT normally be found in a circular supply chain model?",
+  "opts": [
+   "Remanufacture waste",
+   "Reuse products for alternative purpose",
+   "Restart manufacture with fresh inputs",
+   "Recycle unused inputs"
+  ],
+  "red": [
+   "C"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 31,
+  "text": "Which of the following is the product-specific output of production planning that states what is to be made and when?",
+  "opts": [
+   "Master Production Schedule, MPS",
+   "Maximum Material Condition, MMC",
+   "Bill of Materials, BOM",
+   "Material Requirements Planning, MRP"
+  ],
+  "red": [
+   "A"
+  ]
+ },
+ {
+  "ch": "CHƯƠNG 3",
+  "n": 32,
+  "text": "Which of the following offers the best way to reduce carbon emissions?",
+  "opts": [
+   "Increasing the number of distribution centers",
+   "Using air freight for small items",
+   "Fitting all trucks with GPS devices",
+   "Customer pickup, wherever possible"
+  ],
+  "red": [
+   "C"
   ]
  }
 ]

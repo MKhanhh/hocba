@@ -5,7 +5,7 @@
 },
 "de63#2": {
 "cue": "drinkable",
-"pick": "3%"
+"pick": "1%"
 },
 "de63#3": {
 "cue": "fluctuations in orders",
@@ -217,15 +217,15 @@
 },
 "de66#19": {
 "cue": "shift in power",
-"pick": "Large retailer's low pricing"
+"pick": "Better informed consumers"
 },
 "de66#20": {
 "cue": "Sustainability Index",
-"pick": "Distinctive brand differentiation"
+"pick": "Image enhancement"
 },
 "de66#21": {
 "cue": "industry experts",
-"pick": "Social Media"
+"pick": "None of the other options"
 },
 "de66#22": {
 "cue": "customer engagement",
@@ -322,5 +322,505 @@
 "de67#10": {
 "cue": "cloud-based platforms",
 "pick": "SRM, Supplier Selection, Contracting"
+},
+"de67#11": {
+"cue": "influential paradigms",
+"pick": "Lean Manufacturing"
+},
+"de67#12": {
+"cue": "smart services",
+"pick": "Edge Analytics"
+},
+"de67#13": {
+"cue": "sustainable warehouse",
+"pick": "electric vehicles"
+},
+"de67#14": {
+"cue": "next stage",
+"pick": "Inventory optimization"
+},
+"de67#15": {
+"cue": "blockchain in purchasing",
+"pick": "transparency and efficiency"
+},
+"de67#16": {
+"cue": "supported through",
+"pick": "supplier selection"
+},
+"de68#17": {
+"cue": "greatest contribution",
+"pick": "Electric Vehicles"
+},
+"de68#18": {
+"cue": "peer-to-peer",
+"pick": "blockchain"
+},
+"de68#19": {
+"cue": "manufacturers",
+"pick": "material requirements planning mrp"
+},
+"de68#20": {
+"cue": "component of innovation",
+"pick": "Knowledge"
+},
+"de68#21": {
+"cue": "NOT an advantage",
+"pick": "all are benefits"
+},
+"de68#22": {
+"cue": "classified as a branch",
+"pick": "machine learning"
+},
+"de68#23": {
+"cue": "sustainable supply chain program",
+"pick": "Innovation"
+},
+"de68#24": {
+"cue": "technically and commercially",
+"pick": "All are important"
+},
+"de68#25": {
+"cue": "garment",
+"pick": "recover waste"
+},
+"de68#26": {
+"cue": "risk",
+"pick": "Bias"
+},
+"de68#27": {
+"cue": "99% accurate",
+"pick": "Inventory Records"
+},
+"de68#28": {
+"cue": "Cradle-to-Cradle",
+"pick": "All three"
+},
+"de68#29": {
+"cue": "lean manufacturing",
+"pick": "Standard methods"
+},
+"de68#30": {
+"cue": "NOT normally",
+"pick": "fresh inputs"
+},
+"de68#31": {
+"cue": "made and when",
+"pick": "Master Production Schedule"
+},
+"de68#32": {
+"cue": "carbon emissions",
+"pick": "GPS"
+},
+"de69#1": {
+"cue": "weak company performance",
+"pick": "Poor risk management"
+},
+"de69#2": {
+"cue": "drinkable",
+"pick": "1%"
+},
+"de69#3": {
+"cue": "fluctuations in orders",
+"pick": "Bullwhip"
+},
+"de69#4": {
+"cue": "overproduction",
+"pick": "Disposal"
+},
+"de69#5": {
+"cue": "preventive maintenance",
+"pick": "fosters sustainability"
+},
+"de69#6": {
+"cue": "does NOT characterize",
+"pick": "standard and regulation"
+},
+"de69#7": {
+"cue": "demand exceeds expectations",
+"pick": "safety inventory"
+},
+"de69#8": {
+"cue": "predictable variations",
+"pick": "anticipation inventory"
+},
+"de69#9": {
+"cue": "NOT an advantage",
+"pick": "all are benefits"
+},
+"de69#10": {
+"cue": "avoiding a stockout",
+"pick": "Cycle service level"
+},
+"de69#11": {
+"cue": "global warming",
+"pick": "Logistics Service Providers"
+},
+"de69#12": {
+"cue": "purchasing category",
+"pick": "Components"
+},
+"de69#13": {
+"cue": "purchase order",
+"pick": "Types, Quantities, Prices"
+},
+"de69#14": {
+"cue": "NOT qualitative",
+"pick": "Regression"
+},
+"de69#15": {
+"cue": "delivery mode",
+"pick": "Route optimization"
+},
+"de69#16": {
+"cue": "input to supply",
+"pick": "production orders"
+},
+"de69#17": {
+"cue": "one unit at a time",
+"pick": "Carbon footprint will increase"
+},
+"de69#18": {
+"cue": "inventory absorbs",
+"pick": "Level"
+},
+"de69#19": {
+"cue": "exactly the quantity demanded",
+"pick": "Chase"
+},
+"de69#20": {
+"cue": "Purchasing must ensure",
+"pick": "the sourcing process"
+},
+"de69#21": {
+"cue": "cost is a strategic",
+"pick": "Reduce inventory"
+},
+"de69#22": {
+"cue": "by sea",
+"pick": "most sustainable"
+},
+"de69#23": {
+"cue": "successive receipts",
+"pick": "cycle inventory"
+},
+"de69#24": {
+"cue": "contract come into existence",
+"pick": "the seller accepts the PO"
+},
+"de69#25": {
+"cue": "produced internally or purchased",
+"pick": "Make-or-buy"
+},
+"de69#26": {
+"cue": "transport modes operate",
+"pick": "Yes, without that knowledge"
+},
+"de69#27": {
+"cue": "warehouse facilities",
+"pick": "sustainable supply chain management"
+},
+"de69#28": {
+"cue": "subcontracting",
+"pick": "aggregate planning strategies"
+},
+"de69#29": {
+"cue": "released exceed",
+"pick": "inventory is depleted"
+},
+"de69#30": {
+"cue": "list of the components",
+"pick": "Bill of Materials"
+},
+"de69#31": {
+"cue": "what is to be made and when",
+"pick": "Master Production Schedule"
+},
+"de69#32": {
+"cue": "about forecasting",
+"pick": "Forecasts are rarely correct"
+},
+"de69#33": {
+"cue": "series of averages",
+"pick": "Moving Average"
+},
+"de69#34": {
+"cue": "ordering or setup costs",
+"pick": "order preparation"
+},
+"de69#35": {
+"cue": "input to demand",
+"pick": "actual orders"
+},
+"de69#36": {
+"cue": "micro challenge",
+"pick": "Managerial & organizational challenges"
+},
+"de70#1": {
+"cue": "relationship",
+"pick": "customer loyalty"
+},
+"de70#2": {
+"cue": "positive influence",
+"pick": "Organizational commitment and job satisfaction"
+},
+"de70#3": {
+"cue": "fourth P",
+"pick": "Philanthropy"
+},
+"de70#4": {
+"cue": "achieves business sustainability",
+"pick": "for all stakeholders"
+},
+"de70#5": {
+"cue": "collaborate",
+"pick": "Lower administrative costs"
+},
+"de70#6": {
+"cue": "customers hold stronger",
+"pick": "switch suppliers frequently"
+},
+"de70#7": {
+"cue": "deregulation",
+"pick": "lower prices"
+},
+"de70#8": {
+"cue": "opportunity",
+"pick": "social"
+},
+"de70#9": {
+"cue": "sustainable distribution concept",
+"pick": "Carbon footprint can be easily measured"
+},
+"de70#10": {
+"cue": "increasingly regarded",
+"pick": "assessing a firm's commitment"
+},
+"de70#11": {
+"cue": "provided by the ISO 26000",
+"pick": "Guidance"
+},
+"de70#12": {
+"cue": "Large retailers gain influence",
+"pick": "Power Shift"
+},
+"de70#13": {
+"cue": "No Poverty",
+"pick": "SDGs"
+},
+"de70#14": {
+"cue": "biggest challenges",
+"pick": "Hiring and retaining"
+},
+"de70#15": {
+"cue": "laying off workers",
+"pick": "Chase"
+},
+"de70#16": {
+"cue": "public participation",
+"pick": "A principle of Sustainable Development"
+},
+"de70#17": {
+"cue": "describes SDGs",
+"pick": "UN Sustainable Development Goals"
+},
+"de70#18": {
+"cue": "suppliers hold stronger",
+"pick": "rare earth elements"
+},
+"de70#19": {
+"cue": "shift in power",
+"pick": "Better informed consumers"
+},
+"de70#20": {
+"cue": "Sustainability Index",
+"pick": "Image enhancement"
+},
+"de70#21": {
+"cue": "industry experts",
+"pick": "None of the other options"
+},
+"de70#22": {
+"cue": "customer engagement",
+"pick": "All three other options"
+},
+"de70#23": {
+"cue": "characterizes business sustainability",
+"pick": "All three other options"
+},
+"de70#24": {
+"cue": "customers a firm will target",
+"pick": "Business strategy"
+},
+"de70#25": {
+"cue": "hinder",
+"pick": "selective partnerships"
+},
+"de70#26": {
+"cue": "animal carts",
+"pick": "more than a transportation mode"
+},
+"de70#27": {
+"cue": "bulk discounts",
+"pick": "High"
+},
+"de70#28": {
+"cue": "average demand",
+"pick": "Level"
+},
+"de70#29": {
+"cue": "fill rate",
+"pick": "not over time"
+},
+"de70#30": {
+"cue": "smart combination",
+"pick": "most effective and efficient"
+},
+"de70#31": {
+"cue": "electronic",
+"pick": "dell"
+},
+"de70#32": {
+"cue": "point-of-sale",
+"pick": "CRP"
+},
+"de70#33": {
+"cue": "input to demand",
+"pick": "actual orders"
+},
+"de70#34": {
+"cue": "micro challenge",
+"pick": "Managerial & organizational challenges"
+},
+"de70#35": {
+"cue": "three classes",
+"pick": "ABC analysis"
+},
+"de71#1": {
+"cue": "WEF",
+"pick": "10%"
+},
+"de71#2": {
+"cue": "million robots",
+"pick": "1.1"
+},
+"de71#3": {
+"cue": "food production",
+"pick": "byproduct of the main product"
+},
+"de71#4": {
+"cue": "cloud-based fleet management",
+"pick": "improves capacity use"
+},
+"de71#5": {
+"cue": "remanufacturing",
+"pick": "a sustainable manufacturing goal"
+},
+"de71#6": {
+"cue": "flexible manufacturing",
+"pick": "Integrated Cost Leadership/Differentiation"
+},
+"de71#7": {
+"cue": "competitive success",
+"pick": "technological"
+},
+"de71#8": {
+"cue": "information overload",
+"pick": "Extract meaningful information"
+},
+"de71#9": {
+"cue": "LSPs",
+"pick": "to become most sustainable"
+},
+"de71#10": {
+"cue": "cloud-based platforms",
+"pick": "SRM, Supplier Selection, Contracting"
+},
+"de71#11": {
+"cue": "influential paradigms",
+"pick": "Lean Manufacturing"
+},
+"de71#12": {
+"cue": "smart services",
+"pick": "Edge Analytics"
+},
+"de71#13": {
+"cue": "sustainable warehouse",
+"pick": "electric vehicles"
+},
+"de71#14": {
+"cue": "next stage",
+"pick": "Inventory optimization"
+},
+"de71#15": {
+"cue": "blockchain in purchasing",
+"pick": "transparency and efficiency"
+},
+"de71#16": {
+"cue": "supported through",
+"pick": "supplier selection"
+},
+"de71#17": {
+"cue": "greatest contribution",
+"pick": "Electric Vehicles"
+},
+"de71#18": {
+"cue": "peer-to-peer",
+"pick": "blockchain"
+},
+"de71#19": {
+"cue": "manufacturers",
+"pick": "material requirements planning mrp"
+},
+"de71#20": {
+"cue": "component of innovation",
+"pick": "Knowledge"
+},
+"de71#21": {
+"cue": "NOT an advantage",
+"pick": "all are benefits"
+},
+"de71#22": {
+"cue": "classified as a branch",
+"pick": "machine learning"
+},
+"de71#23": {
+"cue": "sustainable supply chain program",
+"pick": "Innovation"
+},
+"de71#24": {
+"cue": "technically and commercially",
+"pick": "All are important"
+},
+"de71#25": {
+"cue": "garment",
+"pick": "recover waste"
+},
+"de71#26": {
+"cue": "risk",
+"pick": "Bias"
+},
+"de71#27": {
+"cue": "99% accurate",
+"pick": "Inventory Records"
+},
+"de71#28": {
+"cue": "Cradle-to-Cradle",
+"pick": "All three"
+},
+"de71#29": {
+"cue": "lean manufacturing",
+"pick": "Standard methods"
+},
+"de71#30": {
+"cue": "NOT normally",
+"pick": "fresh inputs"
+},
+"de71#31": {
+"cue": "made and when",
+"pick": "Master Production Schedule"
+},
+"de71#32": {
+"cue": "carbon emissions",
+"pick": "GPS"
 }
 }
